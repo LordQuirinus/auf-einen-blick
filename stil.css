@@ -389,3 +389,29 @@ small{font-size:.85em}
   .kopf,.fuss,.video figcaption,.knoepfe{display:none}
   body{background:#fff}
 }
+
+/* Geschichte auf einen Blick (9.10, 08.12.2026): Kanalseite /geschichte/ */
+.geschichte-held{background:#fff;padding:clamp(18px,3vw,40px) 0 6px;text-align:center}
+.geschichte-marke{margin:0;line-height:0}
+.geschichte-marke img{display:block;width:min(100%,1600px);height:auto;margin:0 auto}
+.geschichte-leiste{justify-content:center}
+.geschichte-titel{font-size:clamp(2rem,4.4vw,3.2rem);margin:.2em 0 .1em}
+.geschichte-titel span{display:inline-block}
+.folgen-liste,.reihen-liste{list-style:none;margin:10px 0 0;padding:0}
+.folgen-liste .folge{padding:16px 0;border-top:1px solid var(--linie)}
+.folgen-liste h3{font-size:1.5rem;margin:.1em 0 .25em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.folgen-liste h3 a{color:var(--tinte);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.folgen-liste h3 a:hover{color:var(--weinrot)}
+.reihen-liste li{padding:12px 0;border-top:1px solid var(--linie)}
+@media (max-width:700px){
+  .geschichte-marke img{width:min(calc(100vw - 48px),440px)}
+}
+@media (max-width:640px){
+  .nav{gap:12px}
+}
+@media (max-width:420px){
+  .nav{gap:8px}
+  .nav a{font-size:.94rem;min-width:0}
+}
+@media (min-width:701px){.geschichte-leiste{display:none}}
+@media (max-width:700px){.geschichte-leiste{display:flex;flex-direction:row;flex-wrap:wrap;gap:0 .5em;letter-spacing:.16em}.geschichte-leiste .held-trenner,.geschichte-leiste i{display:inline}}
